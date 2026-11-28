@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeFast - Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Type<span>Fast.</span></h1>
+        <p>Test your typing speed and accuracy</p>
+
+        <button id="themeToggle" class="theme-toggle">
+            🌙 Dark Mode
+        </button>
+    </header>
+
+    <!-- Timer Selection -->
+    <div class="timer-options">
+        <label for="duration">Test Duration:</label>
+
+        <select id="duration">
+            <option value="15">15 Seconds</option>
+            <option value="30">30 Seconds</option>
+            <option value="60" selected>60 Seconds</option>
+            <option value="120">120 Seconds</option>
+        </select>
+    </div>
+
+    <!-- Typing Test -->
+    <section id="testSection">
+
+        <div class="stats">
+
+            <div>
+                <h2 id="timer">60</h2>
+                <p>TIME</p>
+            </div>
+
+            <div>
+                <h2 id="wpm">0</h2>
+                <p>WPM</p>
+            </div>
+
+            <div>
+                <h2 id="accuracy">100%</h2>
+                <p>ACCURACY</p>
+            </div>
+
+        </div>
+
+        <div id="quote" class="quote"></div>
+
+        <textarea
+            id="input"
+            placeholder="Start typing here..."
+            spellcheck="false"
+            autocomplete="off"
+            autocorrect="off"
+            autofocus>
+        </textarea>
+
+        <button id="restart">Restart Test ↻</button>
+
+    </section>
+
+    <!-- Results Screen -->
+    <section id="results" class="results" hidden>
+
+        <h2>Test Completed! 🎉</h2>
+
+        <p class="result-subtitle">Here is your typing performance</p>
+
+        <div class="main-result">
+            <h1 id="finalWpm">0</h1>
+            <p>WORDS PER MINUTE</p>
+        </div>
+
+        <div class="result-grid">
+
+            <div class="result-card">
+                <h3 id="finalAccuracy">0%</h3>
+                <p>Accuracy</p>
+            </div>
+
+            <div class="result-card">
+                <h3 id="correctChars">0</h3>
+                <p>Correct Characters</p>
+            </div>
+
+            <div class="result-card">
+                <h3 id="wrongChars">0</h3>
+                <p>Incorrect Characters</p>
+            </div>
+
+            <div class="result-card">
+                <h3 id="finalDuration">60s</h3>
+                <p>Test Duration</p>
+            </div>
+
+        </div>
+
+        <h3 id="performanceMessage">Great Job!</h3>
+
+        <button id="tryAgain">Try Again ↻</button>
+
+    </section>
+
+    <footer>
+        Made with Shubhankar Singh
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
